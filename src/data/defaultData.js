@@ -76,6 +76,15 @@ When I'm not coding, I'm contributing to open source, dancing, playing badminton
   projects: [
     {
       id: 1,
+      name: "Mini AI RAG Assistant",
+      description: "Built a document-grounded Retrieval-Augmented Generation (RAG) application using FastAPI, Next.js, ChromaDB, Redis, Ollama, and Docker. The system ingests PDFs using OpenDataLoader, preserving document structure through structured Markdown conversion and heading-aware chunking, and generates local embeddings using nomic-embed-text. Implemented hybrid retrieval combining semantic vector search with BM25 keyword search using Reciprocal Rank Fusion (RRF) to improve retrieval coverage. Integrated a unified LLM interface supporting OpenAI, Gemini, Claude, DeepSeek, Ollama, and llama.cpp, with citation-backed responses and Server-Sent Events (SSE) streaming. Features Redis-backed conversational memory with semantic recall, rolling summaries, TTL-based session management, and caching, alongside chat exports in Markdown, JSON, and PDF formats. Containerized the five-service architecture using Docker Compose with persistent storage, health checks, and Nginx-based deployment.",
+      tags: ["Python", "FastAPI", "Next.js", "ChromaDB", "Redis", "Ollama", "Docker"],
+      github: "https://github.com/Shubankar-Sridhar/Shubankar-s-Mini-AI-RAG-Assistant",
+      hosted: null,
+      featured: null,
+    },
+    {
+      id: 2,
       name: "Namma Chennai Metro",
       description: "Chennai_Namma_Metro is a web-based navigation service built to help users efficiently traverse the extensive Chennai Metro network, covering over 150 stations across both operational and under-construction lines. The system models the metro as a graph and applies Dijkstra’s Algorithm to compute the shortest path between any two stations, providing detailed route information such as total distance, number of intermediate stations (nodes), and clear identification of required interchanges. In addition to route planning, it offers insights into the network structure, including stations with the highest connectivity, demonstrating practical applications of graph theory and algorithms in solving real-world transportation challenges.",
       tags: ["Python", "Flask", "Networkx", "JavaScript", "HTML", "CSS"],
@@ -85,7 +94,7 @@ When I'm not coding, I'm contributing to open source, dancing, playing badminton
     },
 
     {
-      id: 2,
+      id: 3,
       name: "FinTrack - A One-stop Solution for Managing Finances",
       description: "Built a full-stack personal finance management application using Flask for the REST API backend, React for the dynamic frontend, and SQLite for data persistence. The application features user authentication with SHA256 password hashing, multi-account support (cash, bank, credit), expense tracking with custom categories, income source management, automated recurring payments (weekly/monthly/yearly), EMI/loan tracking with payment schedules, savings goals with progress visualization, and comprehensive analytics including monthly income vs expenses bar charts, category-wise spending doughnut charts, and daily spending trend lines. Deployed on Render with persistent storage for production use.",
       tags: ["Python", "React.js", "Flask", "SQLite", "CSS"],
@@ -94,7 +103,7 @@ When I'm not coding, I'm contributing to open source, dancing, playing badminton
       featured: null,
     },
     {
-      id: 3,
+      id: 4,
       name: "Py-to-C Transpiler",
       description: "Developed a web-based compiler that converts Python code into C by implementing core Theory of Computation concepts. The transpiler processes code through three stages: tokenization using finite automata, AST construction using pushdown automata, and C code generation using the visitor pattern. The application supports variables, numbers and text, lists, nested if-else statements, while loops, for loops with ranges, and print functionality. The web interface features a side-by-side code editor with tabs to view the generated C code, token stream, and syntax tree. Deployed on Render with automatic HTTPS and a clean, minimal design focused on usability.",
       tags: ["Python", "Flask", "HTML", "CSS", "Lexer","Parser"],
@@ -103,7 +112,7 @@ When I'm not coding, I'm contributing to open source, dancing, playing badminton
       featured: null,
     },
     {
-      id: 4,
+      id: 5,
       name: "Pulse - Messaging Application (Basic)",
       description: "A web-based messaging system built using Vanilla JavaScript and Python Flask, designed to enable real-time communication between users through a simple and responsive interface. The system handles message transmission between clients and the server, ensuring that messages are delivered instantly along with accurate timestamps. It models the flow of data through a client-server structure, allowing multiple users to interact seamlessly. In addition to core messaging functionality, the project highlights how dynamic updates and efficient request handling improve user experience, demonstrating practical applications of full-stack development in building interactive web-based communication tools.",
       tags: ["JavaScript", "Python", "Flask", "HTML", "CSS"],
@@ -113,7 +122,7 @@ When I'm not coding, I'm contributing to open source, dancing, playing badminton
     },
 
     {
-      "id": 5,
+      "id": 6,
       "name": "HySecure",
       "description": "HySecure is a hybrid steganography and cryptographic engineering system built to embed confidential messages inside PNG images while providing forward error correction and robust statistical analysis. The application secures data by combining symmetric AES-GCM encryption with an asymmetric RSA key-wrapping mechanism (4096-bit keypairs generated per operation). To ensure data integrity against channel noise or intentional image corruption, it integrates Reed–Solomon error correction algorithms. The core engine applies a hybrid spatial-frequency embedding pipeline using Least Significant Bit (LSB) tracking alongside mid-frequency Discrete Cosine Transform (DCT) modifications. Delivered as a single-instance web application using FastAPI and Jinja2 templates, it exposes endpoints for matrix-based image similarity scoring (MSE, PSNR, SSIM) and Westfeld-style chi-square pairwise steganalysis.",
       "tags": ["Python", "FastAPI", "OpenCV", "NumPy", "Cryptography", "Jinja2"],
@@ -123,7 +132,7 @@ When I'm not coding, I'm contributing to open source, dancing, playing badminton
     },
     
     {
-      id: 6,
+      id: 7,
       name: "Smart City Simulation using Contiki-NG and Cooja",
       description: "A smart city IoT simulation built using Contiki-NG with C and the Cooja simulator, designed to model communication across distributed sensor nodes in a low-power network environment. The system represents the network as interconnected devices that communicate using an event-driven approach, enabling efficient data exchange between nodes. It demonstrates how Contiki-NG’s lightweight kernel supports energy-efficient operations while maintaining reliable communication. In addition to simulating data flow, the project provides insights into network behavior, including node interactions and communication patterns, showcasing the practical use of embedded systems and networking concepts in real-world IoT applications.",
       tags: ["Contiki-NG", "Cooja", "C"],
@@ -137,7 +146,7 @@ When I'm not coding, I'm contributing to open source, dancing, playing badminton
       degree: "B.Tech Computer Science & Engineering (specialising in AI and ML)",
       institution: "VIT University, Chennai",
       year: "2028 (currently in 2nd year)",
-      note: "GPA: 9.18/10",
+      note: "GPA: 9.07/10",
     },
   ],
 
